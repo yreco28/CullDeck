@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-0b7285?style=flat-square">
   <img alt="Lisans" src="https://img.shields.io/badge/license-MIT-2f9e44?style=flat-square">
-  <img alt="Sürüm" src="https://img.shields.io/badge/version-1.0.0-1971c2?style=flat-square">
+  <img alt="Sürüm" src="https://img.shields.io/badge/version-1.0.1-1971c2?style=flat-square">
 </p>
 
 <p align="center">
@@ -96,7 +96,7 @@ CullDeck, binlerce fotoğraf ve videoyu hızlıca gözden geçirip gereksiz olan
 
 ## Kurulum
 
-1. [Releases](https://github.com/yreco28/CullDeck/releases) sayfasından `CullDeck-Setup-1.0.0.exe` (kurulum) veya `CullDeck-Portable-1.0.0.exe` (kurulumsuz) dosyasını indirin.
+1. [Releases](https://github.com/yreco28/CullDeck/releases) sayfasından `CullDeck-Setup-1.0.1.exe` (kurulum) veya `CullDeck-Portable-1.0.1.exe` (kurulumsuz) dosyasını indirin.
 2. Kurulum için Setup dosyasını çalıştırın. Varsayılan hedef klasör `C:\Users\.....\AppData\Local\Programs\CullDeck` olur; isterseniz değiştirebilirsiniz. Kurulum istemiyorsanız Portable dosyasını doğrudan başlatın.
 3. Kurulumdan sonra CullDeck'i başlatın ve bir fotoğraf klasörü seçin.
 

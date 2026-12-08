@@ -100,7 +100,7 @@ export default function App() {
   const [confirmState, setConfirmState] = useState(null)
   // Çoklu oturum: aynı moddan ikinci oturum başlatılırken sorulan seçim (A/B).
   const [sessionChoice, setSessionChoice] = useState(null) // { state, conflicts: [] }
-  const [version, setVersion] = useState('1.0.0')
+  const [version, setVersion] = useState('1.0.1')
   const [userData, setUserData] = useState('')
   const [booted, setBooted] = useState(false)
   const [systemDark, setSystemDark] = useState(true)

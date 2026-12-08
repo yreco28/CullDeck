@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-0b7285?style=flat-square">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-2f9e44?style=flat-square">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-1971c2?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-1971c2?style=flat-square">
 </p>
 
 <p align="center">
@@ -96,7 +96,7 @@ CullDeck is a desktop app built to help you quickly review thousands of photos a
 
 ## Installation
 
-1. Download `CullDeck-Setup-1.0.0.exe` (installer) or `CullDeck-Portable-1.0.0.exe` (no install) from the [Releases](https://github.com/yreco28/CullDeck/releases) page.
+1. Download `CullDeck-Setup-1.0.1.exe` (installer) or `CullDeck-Portable-1.0.1.exe` (no install) from the [Releases](https://github.com/yreco28/CullDeck/releases) page.
 2. Run the Setup file to install; the default target folder is `C:\Users\.....\AppData\Local\Programs\CullDeck` and you can change it if you like. If you prefer no installation, launch the Portable file directly.
 3. Launch CullDeck and choose a photo folder.
 

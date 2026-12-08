@@ -2,7 +2,7 @@ import { createServer } from 'vite'
 import { spawn } from 'node:child_process'
 import electronPath from 'electron'
 
-const server = await createServer({ configFile: 'vite.config.js' })
+const server = await createServer({ configFile: 'vite.config.mjs' })
 await server.listen()
 server.printUrls()
 
