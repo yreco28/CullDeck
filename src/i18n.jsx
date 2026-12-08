@@ -216,6 +216,7 @@ const tr = {
     keepRatio: 'Tutma oranı',
     best: 'En verimli oturum',
     avg: 'Oturum başına ortalama',
+    total: 'Toplam',
     styleHoarder: 'Biriktirici',
     styleHoarderDesc: 'Neredeyse her şeyi tutuyorsunuz',
     styleBalanced: 'Dengeli',
@@ -517,6 +518,7 @@ const en = {
     keepRatio: 'Keep ratio',
     best: 'Most productive session',
     avg: 'Average per session',
+    total: 'Total',
     styleHoarder: 'Hoarder',
     styleHoarderDesc: 'You keep almost everything',
     styleBalanced: 'Balanced',
@@ -604,10 +606,23 @@ const en = {
 
 export const DICTS = { tr, en }
 
+// Development-only guard: warns once per missing key so typos like
+// `stats.total` are caught instead of silently rendering the raw key.
+const missingKeyWarnings = new Set()
+
+function warnMissingKey(lang, key, fallback) {
+  const tag = `${lang}:${key}`
+  if (missingKeyWarnings.has(tag)) return
+  missingKeyWarnings.add(tag)
+  const detail = typeof fallback === 'string' ? ' (EN fallback used)' : ''
+  console.warn(`[i18n] Missing "${key}" in "${lang}" dictionary${detail}`)
+}
+
 export function translate(lang, key, vars) {
   const dict = DICTS[lang] || DICTS.tr
   const value = key.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), dict)
   const fallback = key.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : undefined), DICTS.en)
+  if (typeof value !== 'string' && import.meta.env.DEV) warnMissingKey(lang, key, fallback)
   let text = typeof value === 'string' ? value : typeof fallback === 'string' ? fallback : key
   if (vars) {
     for (const [name, replacement] of Object.entries(vars)) {
